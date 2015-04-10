@@ -372,7 +372,7 @@ Titanium Bar: 13
 
 >Hallowed Flail
 
-![Hallowed Flail Image](http://i.imgur.com/C8P54vn.png)
+![Hallowed Flail Image](http://i.imgur.com/3vJvL4C.png)
 
 Damage 51
 
@@ -398,7 +398,7 @@ Chlorophyte Bar: 12
 
 >Chlorophyte Smasher
 
-![Chlorophyte Smasher Image](http://i.imgur.com/C8P54vn.png)
+![Chlorophyte Smasher Image](http://i.imgur.com/iiVVXKk.png)
 
 Damage 45
 
