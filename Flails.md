@@ -243,4 +243,168 @@ Recipe:
 Pumpkin: 30
 Chain: 3
 
+***
 
+>The Snowball
+
+![The Snowball Image](http://i.imgur.com/GIWYUJj.png)
+
+Damage 15
+
+Knockback 5.75
+
+Recipe:
+Snow Block: 25
+Ice Block: 25
+Chain: 3
+Iron or Lead Flail: 1
+
+***
+
+>Skull and Bones
+
+![Skull and Bones Image](http://i.imgur.com/HGP1X96.png)
+
+Damage 26
+
+Knockback 5
+
+Recipe:
+Cobweb: 15
+Bone: 25
+Chain: 3
+
+***
+
+>Nightmare
+
+![Nightmare Image](http://i.imgur.com/gmhLOiE.png)
+
+Damage 45
+
+Knockback 6.5
+
+Recipe:
+Blue Moon: 1
+The Stinger: 1
+Sunfury: 1
+Ball o' Hurt or The Meatball: 1
+
+***
+
+>Cobalt Flail
+
+![Cobalt Flail Image](http://i.imgur.com/zFMxF3L.png)
+
+Damage 34
+
+Knockback 3
+
+Recipe:
+Cobalt Bar: 10
+
+***
+
+>Palladium Flail
+
+![Palladium Flail Image](http://i.imgur.com/yhqtHSr.png)
+
+Damage 36
+
+Knockback 4
+
+Recipe:
+Palladium Bar: 12
+
+***
+
+>Mythril Flail
+
+![Mythril Flail Image](http://i.imgur.com/Z00Sq6U.png)
+
+Damage 39
+
+Knockback 4
+
+Recipe:
+Mythril Bar: 10
+
+***
+
+>Orichalcum Flail
+
+![Orichalcum Flail Image](http://i.imgur.com/5sVoiyM.png)
+
+Damage 41
+
+Knockback 4
+
+Recipe:
+Orichalcum Bar: 12
+
+***
+
+>Adamantite Flail
+
+![Adamantite Flail Image](http://i.imgur.com/WxSI8vK.png)
+
+Damage 44
+
+Knockback 4
+
+Recipe:
+Adamantite Bar: 12
+
+***
+
+>Titanium Flail
+
+![Titanium Flail Image](http://i.imgur.com/C8P54vn.png)
+
+Damage 46
+
+Knockback 4
+
+Recipe:
+Titanium Bar: 13
+
+***
+
+>Hallowed Flail
+
+![Hallowed Flail Image](http://i.imgur.com/C8P54vn.png)
+
+Damage 51
+
+Knockback 4
+
+Recipe:
+Hallowed Bar: 12
+
+***
+
+>Chlorophyte Crusher
+
+![Chlorophyte Crusher Image](http://i.imgur.com/HM6Lctq.png)
+
+Damage 68
+
+Knockback 18
+
+Recipe:
+Chlorophyte Bar: 12
+
+***
+
+>Chlorophyte Smasher
+
+![Chlorophyte Smasher Image](http://i.imgur.com/C8P54vn.png)
+
+Damage 45
+
+Knockback 4
+
+Special: Fires spore clouds.
+
+Recipe:
+Chlorophyte Bar: 12
