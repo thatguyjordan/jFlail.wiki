@@ -165,3 +165,82 @@ Recipe:
 Meteorite Bar: 20
 Any Gem: 10
 Chain: 3
+
+***
+
+>The Stinger
+
+![The Stinger Image](http://i.imgur.com/mqm26EP.png)
+
+Damage 26
+
+Knockback 8
+
+Special: Poison Chance
+
+Recipe:
+Stinger: 12
+Jungle Spores: 15
+Vine: 3
+
+***
+
+>Sandstorm
+
+![Darude Sandstorm Image](http://i.imgur.com/geFROxk.png)
+
+Damage 17
+
+Knockback 6
+
+Special: Shoots a large amount of sand projectiles.
+
+Currently Unobtainable
+
+***
+
+>Coral Crusher
+
+![Coral Crusher Image](http://i.imgur.com/DY5uHRg.png)
+
+Damage 14
+
+Knockback 6
+
+Special: Shoots bubbles.
+
+Recipe:
+Coral: 15
+Chain: 3
+
+***
+
+>Moonfury
+
+![Moonfury Image](http://i.imgur.com/opHsjcH.png)
+
+Damage 20
+
+Knockback 6
+
+Special: Stars land on enemies the flail hits.
+
+Currently Unobtainable
+
+***
+
+>Pumpkin Masher
+
+![Pumpkin Masher Image](http://i.imgur.com/UtRtbHr.png)
+
+Damage 13
+
+Knockback 6
+
+Special: Explodes into pumpkin chunks when it hits an enemy.
+
+Recipe:
+Pumpkin: 30
+Chain: 3
+
+
